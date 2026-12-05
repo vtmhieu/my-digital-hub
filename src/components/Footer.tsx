@@ -15,7 +15,7 @@ export const Footer = () => (
           Hiring for platform or ML-systems work?
         </h2>
         <p className="mt-4 max-w-[48ch] text-muted-foreground leading-relaxed">
-          I'm looking for internship and MSc thesis roles. Email reaches me fastest.
+          I'm looking for full-time roles, starting after my MSc thesis at Ericsson. Email reaches me fastest.
         </p>
         <a
           href={`mailto:${EMAIL}`}

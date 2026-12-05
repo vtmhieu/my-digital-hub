@@ -373,13 +373,17 @@ const chapters: Chapter[] = [
   {
     id: "now",
     years: "Now",
-    label: "What I work on today",
-    title: "LLM serving, consensus, and multi-agent systems.",
+    label: "What's next",
+    title: "A master thesis at Ericsson, then a full-time role.",
     content: (
       <Reveal>
         <p className="max-w-[55ch] text-lg leading-relaxed text-foreground/85 md:text-xl md:leading-relaxed">
-          That is where my time goes today: LLM serving, distributed consensus, and multi-agent LLM systems, alongside
-          my MSc at KTH.
+          From 18 January 2027 I'm writing my MSc thesis at Ericsson Radio Software in Stockholm. I'll design and
+          build a unified self-service data access model that governs access for both people and AI agents across
+          cloud data platforms like AWS, Snowflake, and OpenSearch.
+        </p>
+        <p className="mt-5 max-w-[55ch] text-lg leading-relaxed text-foreground/85 md:text-xl md:leading-relaxed">
+          After the thesis I'm looking for a full-time role in platform, data, or ML-systems engineering.
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Button size="lg" asChild>
@@ -475,7 +479,7 @@ const About = () => {
       {/* Hero */}
       <section className="container-page grid items-center gap-10 pb-16 pt-10 md:grid-cols-12 md:gap-12 md:pb-24 md:pt-20">
         <div className="md:col-span-7">
-          <p className="enter text-sm font-medium text-primary">Open to internship and thesis roles</p>
+          <p className="enter text-sm font-medium text-primary">Open to full-time roles · Incoming MSc thesis at Ericsson</p>
           <h1
             className="enter mt-5 text-5xl font-semibold leading-[0.95] tracking-tighter md:text-6xl lg:text-7xl"
             style={delay(60)}
