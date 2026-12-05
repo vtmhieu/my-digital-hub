@@ -5,6 +5,18 @@ import { Badge } from "@/components/ui/badge";
 const Experiences = () => {
   const experiences = [
     {
+      company: "Ericsson",
+      position: "Master Thesis Student, Radio Software",
+      period: "From Jan 2027",
+      description: "Incoming MSc thesis (30 ECTS) in Stockholm, starting 18 January 2027: designing and implementing a unified self-service data access model for both human users and AI agents across heterogeneous data platforms.",
+      achievements: [
+        "Define a common access model and lifecycle covering request, policy evaluation, approval, provisioning, audit, review, and revocation.",
+        "Build a portal-agnostic reference architecture with platform-specific adapters that keep each platform's native authorization (AWS, Snowflake, OpenSearch).",
+        "Evaluate how one governed model serves both people and AI agents while keeping least privilege, purpose limitation, and traceability."
+      ],
+      skills: ["Identity & Access Management", "Policy-Based Access Control", "Data Governance", "AWS", "Snowflake", "OpenSearch", "Python", "REST APIs"]
+    },
+    {
       company: "FPT Smart Cloud",
       position: "Cloud Platform Engineer, Founding Platform Team",
       period: "Aug 2023 - Aug 2025",
