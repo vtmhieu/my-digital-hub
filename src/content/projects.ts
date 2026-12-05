@@ -1,3 +1,4 @@
+import { publicUrl } from "@/lib/paths";
 export type ProjectGroup = "platform" | "research" | "side";
 
 export type Project = {
@@ -45,7 +46,7 @@ export const projects: Project[] = [
     featured: true,
     description: "Kubebuilder-based Kubernetes operator for backing up and restoring PersistentVolumeClaims in OpenStack-based clusters using Cinder CSI. Provides declarative CRDs for PVC inventory, snapshot management, and restore operations across multi-cluster environments.",
     tags: ["Kubernetes", "Golang", "Kubebuilder", "Operators", "CRDs", "OpenStack", "Cinder CSI"],
-    architectureImage: "/projects/backup-restore-architecture.jpg",
+    architectureImage: publicUrl("projects/backup-restore-architecture.jpg"),
     githubUrl: "https://github.com/vtmhieu/backup-restore-openstack-mfke",
     docUrl: "https://fptcloud.com/documents/managed-fpt-kubernetes-engine/?doc=backup-restore-vn",
     details: [
@@ -191,7 +192,7 @@ export const projects: Project[] = [
     group: "side",
     description: "Modern, responsive portfolio website showcasing professional experience, projects, and achievements. Built with React and deployed on AWS CloudFront for optimal performance and global availability.",
     tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "AWS", "CloudFront", "Portfolio"],
-    architectureImage: "/projects/portfolio-architecture.jpg",
+    architectureImage: publicUrl("projects/portfolio-architecture.jpg"),
     liveUrl: "https://www.hieuvtm.site",
     details: [
       "Designed and developed a modern, responsive portfolio website with React and TypeScript",

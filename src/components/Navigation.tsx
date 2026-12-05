@@ -4,6 +4,7 @@ import { NavLink } from "./NavLink";
 import { ThemeToggle } from "./ThemeToggle";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "./ui/sheet";
+import { publicUrl } from "@/lib/paths";
 
 export const navItems = [
   { to: "/", label: "About" },
@@ -12,7 +13,7 @@ export const navItems = [
   { to: "/blog", label: "Blog" },
 ];
 
-export const CV_URL = "/HieuVu_CV.pdf";
+export const CV_URL = publicUrl("HieuVu_CV.pdf");
 
 export const Navigation = () => {
   return (

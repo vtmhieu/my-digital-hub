@@ -11,9 +11,10 @@ import Experiences from "./pages/Experiences";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import NotFound from "./pages/NotFound";
+import { BASE_PATH } from "@/lib/paths";
 
 const queryClient = new QueryClient();
-const routerBasename = window.location.hostname === "vtmhieu.github.io" ? "/my-digital-hub" : "/";
+const routerBasename = BASE_PATH || "/";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
